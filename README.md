@@ -7,7 +7,7 @@
 <!-- Typing Animation -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&color=F700FF&center=true&vCenter=true&width=680&lines=Full-Stack+Software+Engineer;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL;Building+Dependable+Software+for+Real+Businesses" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=3000&color=F700FF&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL;Building+Dependable+Software" alt="Typing SVG" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Md Mahmud Ullah Hasan</h1>
